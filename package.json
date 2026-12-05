@@ -1,0 +1,24 @@
+{
+  "name": "mindset-frameco-remotion",
+  "version": "1.0.0",
+  "description": "Remotion recreation of Mindset · FrameCo motion graphics video (System 1 vs System 2).",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "studio": "remotion studio",
+    "render": "remotion render src/index.ts MindsetFrameCo out/mindset-frameco.mp4",
+    "build": "remotion bundle src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.286",
+    "@remotion/google-fonts": "^4.0.286",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.286"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.3"
+  }
+}
